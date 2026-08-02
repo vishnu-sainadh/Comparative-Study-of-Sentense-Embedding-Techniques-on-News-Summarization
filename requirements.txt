@@ -1,0 +1,11 @@
+sentence-transformers
+tensorflow
+tensorflow-hub
+nltk
+sumeval
+rouge
+numpy
+scipy
+pandas
+matplotlib
+tqdm
